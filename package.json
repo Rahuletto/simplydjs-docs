@@ -81,6 +81,7 @@
     "@babel/core": "$@babel/core",
     "immer": "9.0.6",
     "postcss": "$postcss",
-    "browserslist": "$browserslist"
+    "browserslist": "$browserslist",
+    "@babel/plugin-transform-modules-systemjs": "7.29.17"
   }
 }
