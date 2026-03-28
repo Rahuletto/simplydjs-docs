@@ -63,6 +63,327 @@
     "image-size": "2.0.3",
     "serialize-javascript": "7.1.3",
     "svgo": "2.8.4",
-    "toml": "5.0.1"
+    "toml": "5.0.1",
+    "@babel/helper-create-class-features-plugin": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/helper-create-regexp-features-plugin": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/helper-define-polyfill-provider": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/helper-module-transforms": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/helper-remap-async-to-generator": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/helper-replace-supers": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-bugfix-firefox-class-in-computed-class-key": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-bugfix-safari-class-field-initializer-scope": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-bugfix-safari-id-destructuring-collision-in-function-expression": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-bugfix-safari-rest-destructuring-rhs-array": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-bugfix-v8-spread-parameters-in-optional-chaining": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-bugfix-v8-static-class-fields-redefine-readonly": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-proposal-class-properties": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-proposal-object-rest-spread": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-proposal-private-property-in-object": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-syntax-dynamic-import": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-syntax-import-assertions": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-syntax-import-attributes": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-syntax-jsx": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-syntax-object-rest-spread": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-syntax-typescript": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-syntax-unicode-sets-regex": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-arrow-functions": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-async-generator-functions": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-async-to-generator": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-block-scoped-functions": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-block-scoping": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-class-properties": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-class-static-block": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-classes": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-computed-properties": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-destructuring": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-dotall-regex": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-duplicate-keys": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-duplicate-named-capturing-groups-regex": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-dynamic-import": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-explicit-resource-management": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-exponentiation-operator": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-export-namespace-from": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-for-of": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-function-name": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-json-strings": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-literals": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-logical-assignment-operators": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-member-expression-literals": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-modules-amd": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-modules-commonjs": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-modules-systemjs": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-modules-umd": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-named-capturing-groups-regex": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-new-target": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-nullish-coalescing-operator": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-numeric-separator": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-object-rest-spread": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-object-super": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-optional-catch-binding": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-optional-chaining": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-parameters": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-private-methods": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-private-property-in-object": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-property-literals": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-react-constant-elements": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-react-display-name": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-react-jsx": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-react-jsx-development": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-react-pure-annotations": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-regenerator": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-regexp-modifiers": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-reserved-words": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-runtime": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-shorthand-properties": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-spread": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-sticky-regex": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-template-literals": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-typeof-symbol": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-typescript": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-unicode-escapes": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-unicode-property-regex": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-unicode-regex": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/plugin-transform-unicode-sets-regex": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/preset-env": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/preset-modules": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/preset-react": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/preset-typescript": {
+      "@babel/core": "7.29.6"
+    },
+    "@babel/register": {
+      "@babel/core": "7.29.6"
+    },
+    "@docusaurus/core": {
+      "@babel/core": "7.29.6"
+    },
+    "@docusaurus/plugin-pwa": {
+      "@babel/core": "7.29.6"
+    },
+    "@mdx-js/mdx": {
+      "@babel/core": "7.29.6"
+    },
+    "@rollup/plugin-babel": {
+      "@babel/core": "7.29.6"
+    },
+    "@svgr/babel-plugin-add-jsx-attribute": {
+      "@babel/core": "7.29.6"
+    },
+    "@svgr/babel-plugin-replace-jsx-attribute-value": {
+      "@babel/core": "7.29.6"
+    },
+    "@svgr/babel-plugin-svg-dynamic-title": {
+      "@babel/core": "7.29.6"
+    },
+    "@svgr/babel-plugin-svg-em-dimensions": {
+      "@babel/core": "7.29.6"
+    },
+    "@svgr/babel-plugin-transform-react-native-svg": {
+      "@babel/core": "7.29.6"
+    },
+    "@svgr/babel-plugin-transform-svg-component": {
+      "@babel/core": "7.29.6"
+    },
+    "@svgr/babel-preset": {
+      "@babel/core": "7.29.6"
+    },
+    "@svgr/core": {
+      "@babel/core": "7.29.6"
+    },
+    "@svgr/plugin-jsx": {
+      "@babel/core": "7.29.6"
+    },
+    "@svgr/webpack": {
+      "@babel/core": "7.29.6"
+    },
+    "babel-loader": {
+      "@babel/core": "7.29.6"
+    },
+    "babel-plugin-apply-mdx-type-prop": {
+      "@babel/core": "7.29.6"
+    },
+    "babel-plugin-polyfill-corejs2": {
+      "@babel/core": "7.29.6"
+    },
+    "babel-plugin-polyfill-corejs3": {
+      "@babel/core": "7.29.6"
+    },
+    "babel-plugin-polyfill-regenerator": {
+      "@babel/core": "7.29.6"
+    },
+    "docusaurus": {
+      "@babel/core": "7.29.6"
+    },
+    "remark-mdx": {
+      "@babel/core": "7.29.6"
+    },
+    "workbox-build": {
+      "@babel/core": "7.29.6"
+    }
   }
 }
