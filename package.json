@@ -87,6 +87,7 @@
     "http-proxy-middleware": "2.0.12",
     "joi": "17.13.9",
     "rollup": "2.80.0",
-    "decompress": "npm:decompress-secure@4.3.0"
+    "decompress": "npm:decompress-secure@4.3.0",
+    "request": "npm:@cypress/request@4.0.1"
   }
 }
