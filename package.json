@@ -82,6 +82,8 @@
     "immer": "9.0.6",
     "postcss": "$postcss",
     "browserslist": "$browserslist",
-    "brace-expansion": "2.1.7"
+    "brace-expansion": "2.1.7",
+    "ajv@^6.0.0": "6.15.0",
+    "ajv@^8.0.0": "8.20.0"
   }
 }
