@@ -81,6 +81,8 @@
     "@babel/core": "$@babel/core",
     "immer": "9.0.6",
     "postcss": "$postcss",
-    "browserslist": "$browserslist"
+    "browserslist": "$browserslist",
+    "ws@^7.3.1": "7.5.14",
+    "ws@^8.18.0": "8.23.1"
   }
 }
