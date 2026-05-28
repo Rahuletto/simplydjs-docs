@@ -45,6 +45,7 @@
     "docusaurus": "^1.14.7"
   },
   "overrides": {
-    "launch-editor": "2.14.2"
+    "launch-editor": "2.14.2",
+    "lodash": "4.18.0"
   }
 }
