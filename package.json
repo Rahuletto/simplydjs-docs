@@ -81,6 +81,7 @@
     "@babel/core": "$@babel/core",
     "immer": "9.0.6",
     "postcss": "$postcss",
-    "browserslist": "$browserslist"
+    "browserslist": "$browserslist",
+    "proxy-addr": "2.0.8"
   }
 }
