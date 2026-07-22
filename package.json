@@ -81,6 +81,8 @@
     "@babel/core": "$@babel/core",
     "immer": "9.0.6",
     "postcss": "$postcss",
-    "browserslist": "$browserslist"
+    "browserslist": "$browserslist",
+    "js-yaml@^3.0.0": "3.15.2",
+    "js-yaml@^4.0.0": "4.3.2"
   }
 }
