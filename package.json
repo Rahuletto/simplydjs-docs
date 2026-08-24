@@ -86,6 +86,7 @@
     "compression": "1.8.2",
     "http-proxy-middleware": "2.0.12",
     "joi": "17.13.9",
-    "rollup": "2.80.0"
+    "rollup": "2.80.0",
+    "express": "4.22.3"
   }
 }
