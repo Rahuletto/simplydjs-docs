@@ -43,5 +43,8 @@
   },
   "devDependencies": {
     "docusaurus": "^1.14.7"
+  },
+  "overrides": {
+    "nanoid": "3.3.18"
   }
 }
