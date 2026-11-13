@@ -49,6 +49,21 @@
     "lodash": "4.18.0",
     "minimatch": "3.1.4",
     "nanoid": "3.3.18",
-    "picomatch": "2.3.2"
+    "picomatch": "2.3.2",
+    "@svgr/webpack": {
+      "loader-utils": "2.0.3"
+    },
+    "babel-loader": {
+      "loader-utils": "2.0.3"
+    },
+    "file-loader": {
+      "loader-utils": "2.0.3"
+    },
+    "react-dev-utils": {
+      "loader-utils": "2.0.3"
+    },
+    "url-loader": {
+      "loader-utils": "2.0.3"
+    }
   }
 }
