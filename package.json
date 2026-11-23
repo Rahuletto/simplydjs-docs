@@ -47,7 +47,6 @@
   "overrides": {
     "launch-editor": "2.14.2",
     "lodash": "4.18.0",
-    "minimatch": "3.1.4",
-    "nanoid": "3.3.18"
+    "lodash.template": "4.18.0"
   }
 }
