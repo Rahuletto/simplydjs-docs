@@ -67,6 +67,7 @@
     "trim": "0.0.3",
     "webpack-dev-middleware": "7.4.6",
     "glob": "14.0.6",
-    "got": "11.8.5"
+    "got": "11.8.5",
+    "highlight.js": "10.4.1"
   }
 }
