@@ -69,6 +69,7 @@
     "glob": "14.0.6",
     "got": "11.8.5",
     "highlight.js": "10.4.1",
-    "postcss-selector-parser": "6.1.5"
+    "postcss-selector-parser": "6.1.5",
+    "tough-cookie": "4.1.3"
   }
 }
