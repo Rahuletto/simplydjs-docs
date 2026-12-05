@@ -66,6 +66,7 @@
     "toml": "5.0.1",
     "trim": "0.0.3",
     "webpack-dev-middleware": "7.4.6",
-    "glob": "14.0.6"
+    "glob": "14.0.6",
+    "got": "11.8.5"
   }
 }
