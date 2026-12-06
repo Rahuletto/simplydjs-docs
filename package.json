@@ -85,6 +85,7 @@
     "brace-expansion": "2.1.7",
     "compression": "1.8.2",
     "http-proxy-middleware": "2.0.12",
-    "joi": "17.13.9"
+    "joi": "17.13.9",
+    "rollup": "2.80.0"
   }
 }
